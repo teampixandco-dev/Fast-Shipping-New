@@ -18,6 +18,32 @@
     <link href="css/coloring.css" rel="stylesheet" type="text/css">
     <!-- color scheme -->
     <link id="colors" href="css/colors/scheme-01.css" rel="stylesheet" type="text/css">
+    
+    <!-- Select2 and Flatpickr CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+    <style>
+        /* Custom Select2 Theme matching the project's red */
+        .select2-container--default .select2-selection--single {
+            border: 1px solid #ddd;
+            height: 44px;
+            border-radius: 4px;
+        }
+        .select2-container--default .select2-selection--single .select2-selection__rendered {
+            line-height: 44px;
+            padding-left: 15px;
+        }
+        .select2-container--default .select2-selection--single .select2-selection__arrow {
+            height: 44px;
+        }
+        .select2-dropdown {
+            border: 1px solid #ddd;
+        }
+        .select2-container--default .select2-results__option--highlighted[aria-selected] {
+            background-color: var(--primary-color, #DF1411);
+        }
+    </style>
 
 </head>
 
@@ -48,161 +74,10 @@
                             </div>
                             <div class="de-flex-col header-col-mid">
                                 <!-- mainemenu begin -->
-                                <ul id="mainmenu">
-                                    <li><a class="menu-item" href="index.html">Home</a>
-                                        <ul class="mega">
-                                            <li>
-                                                <div class="container">
-                                                    <div class="sb-menu p-4">
-                                                        <div class="row g-3">
-                                                            <div class="col-lg-4 col-md-6 text-center">
-                                                                <div
-                                                                    class="relative hover text-center overflow-hidden rounded-1">
-                                                                    <img src="images/demo/homepage-1.webp"
-                                                                        class="w-100 relative hover-scale-1-1" alt="">
-
-                                                                    <div class="abs abs-centered w-70 z-2 hover-op-1">
-                                                                        <a class="btn-main mb-2"
-                                                                            href="index.html">Multipage</a>
-                                                                        <a class="btn-main"
-                                                                            href="index-onepage.html">One Page</a>
-                                                                    </div>
-                                                                    <div
-                                                                        class="hover-op-05 abs abs-centered bg-dark w-100 h-100 z-1">
-                                                                    </div>
-                                                                </div>
-                                                                <h5 class="mt-2 mb-0">Logistic</h5>
-                                                            </div>
-
-                                                            <div class="col-lg-4 col-md-6 text-center">
-                                                                <div
-                                                                    class="relative hover text-center overflow-hidden rounded-1">
-                                                                    <img src="images/demo/homepage-2.webp"
-                                                                        class="w-100 relative hover-scale-1-1" alt="">
-
-                                                                    <div class="abs abs-centered w-70 z-2 hover-op-1">
-                                                                        <a class="btn-main mb-2"
-                                                                            href="index-ship-freight.html">Multipage</a>
-                                                                        <a class="btn-main"
-                                                                            href="index-ship-freight-onepage.html">One
-                                                                            Page</a>
-                                                                    </div>
-                                                                    <div
-                                                                        class="hover-op-05 abs abs-centered bg-dark w-100 h-100 z-1">
-                                                                    </div>
-                                                                </div>
-                                                                <h5 class="mt-2 mb-0">Ship Freight</h5>
-                                                            </div>
-
-                                                            <div class="col-lg-4 col-md-6 text-center">
-                                                                <div
-                                                                    class="relative hover text-center overflow-hidden rounded-1">
-                                                                    <img src="images/demo/homepage-3.webp"
-                                                                        class="w-100 relative hover-scale-1-1" alt="">
-
-                                                                    <div class="abs abs-centered w-70 z-2 hover-op-1">
-                                                                        <a class="btn-main mb-2"
-                                                                            href="index-air-freight.html">Multipage</a>
-                                                                        <a class="btn-main"
-                                                                            href="index-air-freight-onepage.html">One
-                                                                            Page</a>
-                                                                    </div>
-                                                                    <div
-                                                                        class="hover-op-05 abs abs-centered bg-dark w-100 h-100 z-1">
-                                                                    </div>
-                                                                </div>
-                                                                <h5 class="mt-2 mb-0">Air Freight</h5>
-                                                            </div>
-
-                                                            <div class="col-lg-4 col-md-6 text-center">
-                                                                <div
-                                                                    class="relative hover text-center overflow-hidden rounded-1">
-                                                                    <img src="images/demo/homepage-4.webp"
-                                                                        class="w-100 relative hover-scale-1-1" alt="">
-
-                                                                    <div class="abs abs-centered w-70 z-2 hover-op-1">
-                                                                        <a class="btn-main mb-2"
-                                                                            href="index-truck-freight.html">Multipage</a>
-                                                                        <a class="btn-main"
-                                                                            href="index-truck-freight-onepage.html">One
-                                                                            Page</a>
-                                                                    </div>
-                                                                    <div
-                                                                        class="hover-op-05 abs abs-centered bg-dark w-100 h-100 z-1">
-                                                                    </div>
-                                                                </div>
-                                                                <h5 class="mt-2 mb-0">Truck Freight</h5>
-                                                            </div>
-
-                                                            <div class="col-lg-4 col-md-6 text-center">
-                                                                <div
-                                                                    class="relative hover text-center overflow-hidden rounded-1">
-                                                                    <img src="images/demo/homepage-5.webp"
-                                                                        class="w-100 relative hover-scale-1-1" alt="">
-
-                                                                    <div class="abs abs-centered w-70 z-2 hover-op-1">
-                                                                        <a class="btn-main mb-2"
-                                                                            href="index-warehouse.html">Multipage</a>
-                                                                        <a class="btn-main"
-                                                                            href="index-warehouse-onepage.html">One
-                                                                            Page</a>
-                                                                    </div>
-                                                                    <div
-                                                                        class="hover-op-05 abs abs-centered bg-dark w-100 h-100 z-1">
-                                                                    </div>
-                                                                </div>
-                                                                <h5 class="mt-2 mb-0">Warehouse</h5>
-                                                            </div>
-
-                                                            <div class="col-lg-4 col-md-6 text-center">
-                                                                <div
-                                                                    class="relative hover text-center overflow-hidden rounded-1">
-                                                                    <img src="images/demo/homepage-6.webp"
-                                                                        class="w-100 relative hover-scale-1-1" alt="">
-
-                                                                    <div class="abs abs-centered w-70 z-2 hover-op-1">
-                                                                        <a class="btn-main mb-2"
-                                                                            href="index-moving-company.html">Multipage</a>
-                                                                        <a class="btn-main"
-                                                                            href="index-moving-company-onepage.html">One
-                                                                            Page</a>
-                                                                    </div>
-                                                                    <div
-                                                                        class="hover-op-05 abs abs-centered bg-dark w-100 h-100 z-1">
-                                                                    </div>
-                                                                </div>
-                                                                <h5 class="mt-2 mb-0">Moving Service</h5>
-                                                            </div>
-
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </li>
-                                    <li><a class="menu-item" href="services.html">Services</a>
-                                        <ul>
-                                            <li><a href="services.html">Services 1</a></li>
-                                            <li><a href="services-2.html">Services 2</a></li>
-                                            <li><a href="service-single.html">Service Single</a></li>
-                                        </ul>
-                                    </li>
-                                    <li><a class="menu-item" href="#">Company</a>
-                                        <ul>
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="team.html">Our Team</a></li>
-                                            <li><a href="certifications.html">Certifications</a></li>
-                                            <li><a href="careers.html">Careers</a></li>
-                                        </ul>
-                                    </li>
-                                    <li><a class="menu-item" href="#">Pages</a>
-                                        <ul>
-                                            <li><a href="track.html">Track Your Package</a></li>
-                                            <li><a href="booking.html">Book Shipment</a></li>
-                                            <li><a href="faq.html">FAQ</a></li>
-                                            <li><a href="testimonials.html">Testimonials</a></li>
-                                        </ul>
-                                    </li>
+                              <ul id="mainmenu">
+                                    <li><a class="menu-item" href="index.html">Home</a></li>
+                                    <li><a class="menu-item" href="about.html">About Us</a></li>
+                                    <li><a class="menu-item" href="services-2.html">Services</a></li>
                                     <li><a class="menu-item" href="blog.html">Blog</a></li>
                                     <li><a class="menu-item" href="contact.html">Contact</a></li>
                                 </ul>
@@ -519,8 +394,8 @@
                                     <ul>
                                         <li><a href="service-single.html">Trucking</a></li>
                                         <li><a href="service-single.html">Air Freight</a></li>
-                                        <li><a href="service-single.html">Ship Freight</a></li>
-                                        <li><a href="service-single.html">Rail Freight</a></li>
+                                        <li><a href="service-single.html">Sea Freight</a></li>
+                                        <li><a href="service-single.html">Ship Spares Supply</a></li>
                                         <li><a href="service-single.html">Warehousing</a></li>
                                         <li><a href="service-single.html">Customs Brokerage</a></li>
                                     </ul>
@@ -560,17 +435,18 @@
 
                         <div class="widget">
                             <div class="op-5 fs-15">Email</div>
-                            <h3>contact@logixpress.com</h3>
+                            <h3>sujith@fastinternationalsshipping.com</h3>
 
                             <div class="spacer-20"></div>
 
                             <div class="op-5 fs-15">Phone</div>
-                            <h3>+929 333 9296</h3>
+                            <h3>+94-112-243727</h3>
+                            <h3>+94-777-938998</h3>
 
                             <div class="spacer-20"></div>
 
                             <div class="op-5 fs-15">Office Location</div>
-                            <h3>100 S Main St, New York, NY</h3>
+                            <h3>142/1 Dandugama, Ja-ela Sri Lanka.</h3>
 
                             <div class="spacer-20"></div>
 
@@ -582,7 +458,7 @@
                 <div class="container">
                     <div class="row">
                         <div class="col-md-12 text-center">
-                            Copyright 2025 LogiXpress by Designesia
+                           Copyright 2026 Pixandco
                         </div>
                     </div>
                 </div>
@@ -606,9 +482,9 @@
             <h5>Our Services</h5>
             <ul class="ul-check">
                 <li>Trucking</li>
-                <li>Air Fright</li>
-                <li>Ship Freight</li>
-                <li>Rail Freight</li>
+                <li>Air Freight</li>
+                <li>Sea Freight</li>
+                <li>Ship Spares Supply</li>
                 <li>Warehousing</li>
                 <li>Customs Brokerage</li>
                 <li>Last-Mile Delivery</li>
@@ -618,9 +494,10 @@
             <div class="spacer-30-line"></div>
 
             <h5>Contact Us</h5>
-            <div><i class="icofont-phone me-2 op-5"></i>+929 333 9296</div>
-            <div><i class="icofont-location-pin me-2 op-5"></i>100 S Main St, New York, NY </div>
-            <div><i class="icofont-envelope me-2 op-5"></i>contact@logixpress.com</div>
+            <div><i class="icofont-phone me-2 op-5"></i>+94-112-243727</div>
+            <div><i class="icofont-phone me-2 op-5"></i>+94-777-938998</div>
+            <div><i class="icofont-location-pin me-2 op-5"></i>142/1 Dandugama, Ja-ela Sri Lanka. </div>
+            <div><i class="icofont-envelope me-2 op-5"></i>sujith@fastinternationalsshipping.com</div>
 
             <div class="spacer-30-line"></div>
 
@@ -645,6 +522,34 @@
     <script src="js/plugins.js"></script>
     <script src="js/designesia.js"></script>
     <script src="js/validation-booking.js"></script>
+
+    <!-- Select2 and Flatpickr JS -->
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <script>
+        $(document).ready(function() {
+            // Initialize Select2
+            $('select').select2({
+                width: '100%',
+                minimumResultsForSearch: Infinity // Hide search box
+            });
+
+            // Initialize Flatpickr for Date
+            flatpickr('#pickup_date, #delivery_deadline', {
+                dateFormat: "Y-m-d",
+                minDate: "today"
+            });
+
+            // Initialize Flatpickr for Time
+            flatpickr('#pickup_time', {
+                enableTime: true,
+                noCalendar: true,
+                dateFormat: "H:i",
+                time_24hr: true
+            });
+        });
+    </script>
 
 </body>
 

@@ -35,7 +35,10 @@ $(document).ready(function(){
             var submitBtn = $(this).find('button[type="submit"]');
             submitBtn.attr({'disabled' : true}).text('Sending...');
 
-            $.post("booking.php", $(this).serialize(), function(result){
+            // PASTE YOUR GOOGLE APP SCRIPT URL HERE
+            var GOOGLE_SHEET_URL = "YOUR_GOOGLE_APP_SCRIPT_URL_HERE";
+
+            $.post(GOOGLE_SHEET_URL, $(this).serialize(), function(result){
                 if(result === 'sent'){
                     submitBtn.text('Success');
                     $('#success_message').fadeIn(500);
